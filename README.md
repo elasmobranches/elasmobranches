@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Full portfolio, publications, and project details → <a href="https://elasmobranches.github.io/"><b>elasmobranches.github.io</b></a>
+  Portfolio &amp; Publications → <a href="https://elasmobranches.github.io/"><b>elasmobranches.github.io</b></a>
 </p>
 
 <p align="center">
