@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0d262b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="200" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="200" rx="14" fill="url(#grid)"/>
+
+  <!-- Subtle depth-contour waves on right -->
+  <path d="M 560 200 Q 650 110 740 130 T 900 40" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M 600 200 Q 690 125 780 145 T 900 75" fill="none" stroke="#34d399" stroke-opacity="0.20" stroke-width="1.5"/>
+  <path d="M 640 200 Q 730 140 820 160 T 900 110" fill="none" stroke="#818cf8" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="44" y="34" width="64" height="3.5" rx="2" fill="url(#accent)"/>
+
+  <!-- Name -->
+  <text x="44" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
+    DongSeok Shin
+  </text>
+
+  <!-- Subtitle -->
+  <text x="44" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#94a3b8">
+    Edge Computer Vision  ·  Robotics Perception  ·  Applied AI
+  </text>
+
+  <!-- Affiliation & Portfolio pill -->
+  <text x="44" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#34d399">
+    Sejong University (@agtechresearch)   |   elasmobranches.github.io
+  </text>
+
+  <!-- Subtle border -->
+  <rect x="0.75" y="0.75" width="898.5" height="198.5" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+</svg>
