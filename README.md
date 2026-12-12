@@ -1,11 +1,7 @@
 <p align="center">
   <a href="https://elasmobranches.github.io/">
-    <img src="assets/header.svg" width="100%" alt="DongSeok Shin — Edge Computer Vision, Robotics Perception & Applied AI"/>
+    <img src="assets/header.svg" width="100%" alt="DongSeok Shin — Computer Vision, Robot Vision in Agriculture, On-Device Optimization"/>
   </a>
-</p>
-
-<p align="center">
-  <img src="assets/interests.svg" width="100%" alt="Research and engineering interests"/>
 </p>
 
 <p align="center">
