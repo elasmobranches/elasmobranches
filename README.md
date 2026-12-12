@@ -4,9 +4,8 @@
   </a>
 </p>
 
-<p align="center">
-  Portfolio &amp; Publications → <a href="https://elasmobranches.github.io/"><b>elasmobranches.github.io</b></a>
-</p>
+I build vision and AI systems for agricultural robots, focusing on controlled baselines, understanding where accuracy gains actually come from, and measuring real deployment cost on edge hardware.  
+Full portfolio and publications → **[elasmobranches.github.io](https://elasmobranches.github.io/)**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,docker,linux,git&theme=dark" alt="Core tech stack"/>
