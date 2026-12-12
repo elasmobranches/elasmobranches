@@ -36,9 +36,9 @@
     Edge Computer Vision  ·  Robotics Perception  ·  Applied AI
   </text>
 
-  <!-- Affiliation -->
+  <!-- Org handle -->
   <text x="44" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#34d399">
-    Sejong University · @agtechresearch
+    @agtechresearch
   </text>
 
   <!-- Subtle border -->
