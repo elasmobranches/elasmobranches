@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b1220"/>
@@ -19,19 +19,19 @@
     </pattern>
   </defs>
 
-  <rect width="900" height="184" rx="14" fill="url(#bg)"/>
-  <rect width="900" height="184" rx="14" fill="url(#grid)"/>
+  <rect width="900" height="284" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="284" rx="14" fill="url(#grid)"/>
 
   <!-- Subtle contour waves on right -->
-  <path d="M 520 184 Q 620 96 730 116 T 900 30" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5"/>
-  <path d="M 565 184 Q 665 112 775 132 T 900 66" fill="none" stroke="#82cf6e" stroke-opacity="0.20" stroke-width="1.5"/>
-  <path d="M 610 184 Q 710 128 820 148 T 900 102" fill="none" stroke="#34d399" stroke-opacity="0.16" stroke-width="1.5"/>
+  <path d="M 520 284 Q 625 150 735 175 T 900 50" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M 565 284 Q 670 172 780 197 T 900 96" fill="none" stroke="#82cf6e" stroke-opacity="0.20" stroke-width="1.5"/>
+  <path d="M 610 284 Q 715 194 825 219 T 900 142" fill="none" stroke="#34d399" stroke-opacity="0.16" stroke-width="1.5"/>
 
   <!-- Soft radial glow behind manta ray logo -->
-  <circle cx="778" cy="92" r="78" fill="url(#glow)"/>
+  <circle cx="778" cy="138" r="88" fill="url(#glow)"/>
 
   <!-- Elasmobranch manta ray logo -->
-  <g transform="translate(718, 32) scale(1.88)">
+  <g transform="translate(714, 74) scale(2.0)">
     <g transform="rotate(24 32 32)">
       <path d="M 30.6 42.5 C 30.7 49.0, 29.4 55.2, 26.8 60.4 C 26.4 61.1, 27.3 61.6, 27.9 60.9 C 31.1 55.6, 32.9 49.2, 33.4 42.5 Z" fill="#5da64e"/>
       <path d="M 27.5 40.8 C 27.2 44.2, 29.2 45.8, 32.0 45.8 C 34.8 45.8, 36.8 44.2, 36.5 40.8 Z" fill="#6ab85a"/>
@@ -49,39 +49,53 @@
   </g>
 
   <!-- Top accent bar -->
-  <rect x="44" y="34" width="64" height="3.5" rx="2" fill="url(#accent)"/>
+  <rect x="44" y="30" width="64" height="3.5" rx="2" fill="url(#accent)"/>
 
   <!-- Name -->
-  <text x="44" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
+  <text x="44" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="35" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
     DongSeok Shin
   </text>
 
   <!-- Small label -->
-  <text x="44" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b" letter-spacing="1.2">
+  <text x="44" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748b" letter-spacing="1.2">
     INTERESTED IN
   </text>
 
   <!-- Pill 1: Computer Vision -->
-  <rect x="44" y="122" width="144" height="30" rx="8" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
-  <circle cx="59" cy="137" r="3" fill="#38bdf8"/>
-  <text x="70" y="141.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+  <rect x="44" y="114" width="144" height="29" rx="8" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="59" cy="128.5" r="3" fill="#38bdf8"/>
+  <text x="70" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
     Computer Vision
   </text>
 
   <!-- Pill 2: Robot Vision in Agriculture -->
-  <rect x="198" y="122" width="212" height="30" rx="8" fill="#82cf6e" fill-opacity="0.10" stroke="#82cf6e" stroke-opacity="0.38" stroke-width="1"/>
-  <circle cx="213" cy="137" r="3" fill="#82cf6e"/>
-  <text x="224" y="141.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+  <rect x="198" y="114" width="212" height="29" rx="8" fill="#82cf6e" fill-opacity="0.10" stroke="#82cf6e" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="213" cy="128.5" r="3" fill="#82cf6e"/>
+  <text x="224" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
     Robot Vision in Agriculture
   </text>
 
   <!-- Pill 3: On-Device Optimization -->
-  <rect x="420" y="122" width="188" height="30" rx="8" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.38" stroke-width="1"/>
-  <circle cx="435" cy="137" r="3" fill="#34d399"/>
-  <text x="446" y="141.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+  <rect x="420" y="114" width="188" height="29" rx="8" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="435" cy="128.5" r="3" fill="#34d399"/>
+  <text x="446" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
     On-Device Optimization
   </text>
 
+  <!-- Concise intro inside card -->
+  <text x="44" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#cbd5e1">
+    Hi, I'm a graduate student in South Korea exploring practical AI for agriculture.
+  </text>
+  <text x="44" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">
+    I study what drives perception gains in greenhouse robots and how to run them fast on edge devices.
+  </text>
+
+  <!-- Clickable Portfolio CTA pill inside card -->
+  <rect x="44" y="220" width="268" height="32" rx="8" fill="#82cf6e" fill-opacity="0.16" stroke="#82cf6e" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="60" y="240.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#dcf5c9">
+    Portfolio &amp; Publications  ·  Click here →
+  </text>
+
   <!-- Subtle border -->
-  <rect x="0.75" y="0.75" width="898.5" height="182.5" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="898.5" height="282.5" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
 </svg>
