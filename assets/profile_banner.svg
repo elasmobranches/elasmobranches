@@ -88,10 +88,10 @@
   </text>
 
   <!-- Concise intro inside card -->
-  <text x="44" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#cbd5e1">
+  <text x="44" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">
     I'm a graduate student in South Korea exploring practical AI for agriculture.
   </text>
-  <text x="44" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">
+  <text x="44" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">
     My research focuses on improving visual perception in agricultural environments.
   </text>
 
