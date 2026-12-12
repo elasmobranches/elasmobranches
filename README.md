@@ -9,5 +9,5 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,docker,linux,bash,fastapi,ros&theme=dark" alt="Core tech stack"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,docker,linux&theme=dark" alt="Core tech stack"/>
 </p>
