@@ -87,13 +87,17 @@
     Hi, I'm a graduate student in South Korea exploring practical AI for agriculture.
   </text>
   <text x="44" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">
-    I study what drives perception gains in greenhouse robots and how to run them fast on edge devices.
+    My research focuses on improving visual perception in agricultural environments.
   </text>
 
-  <!-- Clickable Portfolio CTA pill inside card -->
-  <rect x="44" y="220" width="268" height="32" rx="8" fill="#82cf6e" fill-opacity="0.16" stroke="#82cf6e" stroke-opacity="0.55" stroke-width="1"/>
-  <text x="60" y="240.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#dcf5c9">
-    Portfolio &amp; Publications  ·  Click here →
+  <!-- Clickable Portfolio CTA bar inside card -->
+  <rect x="44" y="220" width="268" height="32" rx="9" fill="#ffffff" fill-opacity="0.05" stroke="#82cf6e" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="58" y="240.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+    Portfolio &amp; Publications
+  </text>
+  <rect x="220" y="224" width="84" height="24" rx="6" fill="#82cf6e"/>
+  <text x="262" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1220">
+    Click here
   </text>
 
   <!-- Subtle border -->
