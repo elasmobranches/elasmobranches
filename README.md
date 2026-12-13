@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://elasmobranches.github.io/">
-    <img src="assets/header_card.svg" width="100%" alt="DongSeok Shin — Computer &amp; Robot Vision in Agriculture, On-Device Optimization"/>
+    <img src="assets/greenhouse_banner.svg" width="100%" alt="DongSeok Shin — Computer &amp; Robot Vision in Agriculture, On-Device Optimization"/>
   </a>
 </p>
 
