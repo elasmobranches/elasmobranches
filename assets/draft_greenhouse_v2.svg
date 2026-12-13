@@ -32,12 +32,12 @@
     </linearGradient>
     <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0f192d" stop-opacity="1"/>
-      <stop offset="45%" stop-color="#0f192d" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#0f192d" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#0f192d" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="bedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0b2429" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0b2429" stop-opacity="0.03"/>
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
@@ -52,76 +52,120 @@
     <rect width="900" height="296" fill="url(#bg)"/>
     <rect width="900" height="296" fill="url(#grid)"/>
 
-    <!-- ==================== GREENHOUSE PERSPECTIVE SCENE (RIGHT HALF) ==================== -->
-    <!-- Soft atmospheric glow at greenhouse vanishing point (730, 152) -->
-    <ellipse cx="730" cy="152" rx="190" ry="125" fill="url(#vanishGlow)"/>
+    <!-- ==================== SYMMETRIC GREENHOUSE SCENE (CENTERED AT x=720) ==================== -->
+    <!-- Soft atmospheric glow at greenhouse vanishing point (720, 152) -->
+    <ellipse cx="720" cy="152" rx="185" ry="125" fill="url(#vanishGlow)"/>
 
-    <!-- Perspective longitudinal structural rails (converging to 730, 152) -->
+    <!-- Perspective longitudinal structural rails (symmetric around x=720) -->
     <g stroke="#38bdf8" stroke-linecap="round" fill="none">
       <!-- Top ridge rail -->
-      <line x1="730" y1="68" x2="730" y2="0" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="720" y1="68" x2="720" y2="0" stroke-opacity="0.22" stroke-width="1.2"/>
       <!-- Upper-left & upper-right roof purlins -->
-      <line x1="730" y1="152" x2="495" y2="-10" stroke-opacity="0.14" stroke-width="1"/>
-      <line x1="730" y1="152" x2="965" y2="-10" stroke-opacity="0.16" stroke-width="1"/>
-      <line x1="730" y1="152" x2="455" y2="76" stroke-opacity="0.12" stroke-width="1"/>
-      <line x1="730" y1="152" x2="985" y2="76" stroke-opacity="0.15" stroke-width="1"/>
+      <line x1="720" y1="152" x2="500" y2="-10" stroke-opacity="0.15" stroke-width="1"/>
+      <line x1="720" y1="152" x2="940" y2="-10" stroke-opacity="0.15" stroke-width="1"/>
+      <line x1="720" y1="152" x2="480" y2="76" stroke-opacity="0.14" stroke-width="1"/>
+      <line x1="720" y1="152" x2="960" y2="76" stroke-opacity="0.14" stroke-width="1"/>
       <!-- Side eave rails -->
-      <line x1="730" y1="152" x2="460" y2="178" stroke-opacity="0.14" stroke-width="1"/>
-      <line x1="730" y1="152" x2="980" y2="178" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="720" y1="152" x2="490" y2="178" stroke-opacity="0.15" stroke-width="1"/>
+      <line x1="720" y1="152" x2="950" y2="178" stroke-opacity="0.15" stroke-width="1"/>
       <!-- Aisle floor guide lines -->
-      <line x1="730" y1="168" x2="540" y2="296" stroke="#82cf6e" stroke-opacity="0.24" stroke-width="1.2"/>
-      <line x1="730" y1="168" x2="920" y2="296" stroke="#82cf6e" stroke-opacity="0.24" stroke-width="1.2"/>
+      <line x1="720" y1="168" x2="580" y2="296" stroke="#82cf6e" stroke-opacity="0.24" stroke-width="1.2"/>
+      <line x1="720" y1="168" x2="860" y2="296" stroke="#82cf6e" stroke-opacity="0.24" stroke-width="1.2"/>
       <!-- Center aisle subtle dashed line -->
-      <line x1="730" y1="176" x2="730" y2="296" stroke="#82cf6e" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="720" y1="176" x2="720" y2="296" stroke="#82cf6e" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
     </g>
 
-    <!-- Greenhouse crop beds (left & right perspective trapezoids) -->
-    <polygon points="480,296 540,296 675,204 652,204" fill="url(#bedGrad)" stroke="#34d399" stroke-opacity="0.18" stroke-width="1"/>
-    <polygon points="980,296 920,296 785,204 808,204" fill="url(#bedGrad)" stroke="#34d399" stroke-opacity="0.20" stroke-width="1"/>
+    <!-- Symmetric greenhouse crop beds (exact mirror around x=720) -->
+    <polygon points="536,296 580,296 672,204 652,204" fill="url(#bedGrad)" stroke="#34d399" stroke-opacity="0.20" stroke-width="1"/>
+    <polygon points="904,296 860,296 768,204 788,204" fill="url(#bedGrad)" stroke="#34d399" stroke-opacity="0.20" stroke-width="1"/>
 
-    <!-- Minimal geometric foliage silhouettes along beds -->
-    <g fill="#82cf6e">
-      <circle cx="545" cy="274" r="14" fill-opacity="0.10"/>
-      <circle cx="572" cy="260" r="11" fill-opacity="0.12"/>
-      <circle cx="602" cy="242" r="9" fill-opacity="0.10"/>
-      <circle cx="628" cy="226" r="7" fill-opacity="0.09"/>
-
-      <circle cx="888" cy="272" r="16" fill-opacity="0.12"/>
-      <circle cx="858" cy="256" r="12" fill-opacity="0.13"/>
-      <circle cx="830" cy="239" r="9.5" fill-opacity="0.11"/>
-      <circle cx="806" cy="224" r="7.5" fill-opacity="0.10"/>
+    <!-- Symmetric minimalist leafy plants along both beds (far -> near) -->
+    <!-- Pair 4 (farthest) -->
+    <g transform="translate(646, 218) scale(0.54)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.50" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.30" stroke="#82cf6e" stroke-opacity="0.52" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.32" stroke="#34d399" stroke-opacity="0.52" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.28" stroke="#82cf6e" stroke-opacity="0.48" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(794, 218) scale(-0.54, 0.54)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.50" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.30" stroke="#82cf6e" stroke-opacity="0.52" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.32" stroke="#34d399" stroke-opacity="0.52" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.28" stroke="#82cf6e" stroke-opacity="0.48" stroke-width="0.8"/>
     </g>
 
-    <!-- Receding arched greenhouse ribs (far -> near) -->
+    <!-- Pair 3 -->
+    <g transform="translate(625, 236) scale(0.72)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.52" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.32" stroke="#82cf6e" stroke-opacity="0.54" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.34" stroke="#34d399" stroke-opacity="0.54" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.30" stroke="#82cf6e" stroke-opacity="0.50" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(815, 236) scale(-0.72, 0.72)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.52" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.32" stroke="#82cf6e" stroke-opacity="0.54" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.34" stroke="#34d399" stroke-opacity="0.54" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.30" stroke="#82cf6e" stroke-opacity="0.50" stroke-width="0.8"/>
+    </g>
+
+    <!-- Pair 2 -->
+    <g transform="translate(602, 257) scale(0.92)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.34" stroke="#82cf6e" stroke-opacity="0.56" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.36" stroke="#34d399" stroke-opacity="0.56" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.32" stroke="#82cf6e" stroke-opacity="0.52" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(838, 257) scale(-0.92, 0.92)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.34" stroke="#82cf6e" stroke-opacity="0.56" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.36" stroke="#34d399" stroke-opacity="0.56" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.32" stroke="#82cf6e" stroke-opacity="0.52" stroke-width="0.8"/>
+    </g>
+
+    <!-- Pair 1 (nearest) -->
+    <g transform="translate(578, 278) scale(1.15)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.36" stroke="#82cf6e" stroke-opacity="0.58" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.38" stroke="#34d399" stroke-opacity="0.58" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.34" stroke="#82cf6e" stroke-opacity="0.54" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(862, 278) scale(-1.15, 1.15)">
+      <path d="M 0 0 L 0 -17" stroke="#82cf6e" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M 0 -6 C -7 -8, -11 -14, -9 -18 C -4 -17, -1 -12, 0 -6 Z" fill="#82cf6e" fill-opacity="0.36" stroke="#82cf6e" stroke-opacity="0.58" stroke-width="0.9"/>
+      <path d="M 0 -11 C 7 -13, 11 -19, 9 -23 C 4 -22, 1 -17, 0 -11 Z" fill="#34d399" fill-opacity="0.38" stroke="#34d399" stroke-opacity="0.58" stroke-width="0.9"/>
+      <path d="M 0 -15 C -2.5 -20, -1 -25, 1.5 -27 C 3.5 -23, 2.5 -18, 0 -15 Z" fill="#dcf5c9" fill-opacity="0.34" stroke="#82cf6e" stroke-opacity="0.54" stroke-width="0.8"/>
+    </g>
+
+    <!-- Receding arched greenhouse ribs (symmetric around x=720) -->
     <!-- Arch 1 (farthest) -->
-    <path d="M 672 204 L 672 150 Q 672 104 730 100 Q 788 104 788 150 L 788 204" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
+    <path d="M 668 204 L 668 150 Q 668 104 720 100 Q 772 104 772 150 L 772 204" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
     <!-- Arch 2 -->
-    <path d="M 638 228 L 638 148 Q 638 82 730 76 Q 822 82 822 148 L 822 228" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M 636 228 L 636 148 Q 636 82 720 76 Q 804 82 804 148 L 804 228" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
     <!-- Arch 3 -->
-    <path d="M 594 258 L 594 146 Q 594 52 730 44 Q 866 52 866 146 L 866 258" fill="none" stroke="#82cf6e" stroke-opacity="0.25" stroke-width="1.4"/>
+    <path d="M 594 258 L 594 146 Q 594 52 720 44 Q 846 52 846 146 L 846 258" fill="none" stroke="#82cf6e" stroke-opacity="0.25" stroke-width="1.4"/>
     <!-- Arch 4 (nearest) -->
-    <path d="M 538 296 L 538 144 Q 538 16 730 6 Q 922 16 922 144 L 922 296" fill="none" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.6"/>
+    <path d="M 542 296 L 542 144 Q 542 16 720 6 Q 898 16 898 144 L 898 296" fill="none" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.6"/>
 
     <!-- Luminous swim-stream trails curving through the greenhouse aisle -->
-    <path d="M 530 228 C 595 215, 640 160, 712 156" fill="none" stroke="url(#wakeGrad1)" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 552 246 C 618 232, 662 178, 730 170" fill="none" stroke="url(#wakeGrad2)" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 575 198 C 632 184, 668 140, 732 134" fill="none" stroke="url(#wakeGrad2)" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 550 222 C 605 208, 646 158, 704 152" fill="none" stroke="url(#wakeGrad1)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 568 240 C 625 224, 664 176, 722 168" fill="none" stroke="url(#wakeGrad2)" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 588 192 C 638 178, 668 138, 724 132" fill="none" stroke="url(#wakeGrad2)" stroke-width="1.2" stroke-linecap="round"/>
 
-    <!-- Subtle floating light motes / bubbles along swim path -->
+    <!-- Subtle floating light motes along swim path -->
     <g fill="#dcf5c9">
-      <circle cx="628" cy="188" r="2.2" fill-opacity="0.55"/>
-      <circle cx="654" cy="166" r="1.5" fill-opacity="0.45"/>
-      <circle cx="678" cy="196" r="1.8" fill-opacity="0.40"/>
-      <circle cx="702" cy="126" r="1.6" fill-opacity="0.45"/>
-      <circle cx="838" cy="108" r="2.0" fill-opacity="0.35"/>
-      <circle cx="812" cy="186" r="1.5" fill-opacity="0.35"/>
+      <circle cx="634" cy="184" r="2.0" fill-opacity="0.50"/>
+      <circle cx="658" cy="164" r="1.5" fill-opacity="0.42"/>
+      <circle cx="680" cy="192" r="1.7" fill-opacity="0.38"/>
+      <circle cx="700" cy="126" r="1.5" fill-opacity="0.42"/>
+      <circle cx="826" cy="110" r="1.8" fill-opacity="0.32"/>
+      <circle cx="804" cy="184" r="1.5" fill-opacity="0.32"/>
     </g>
 
     <!-- Soft radial glow behind swimming manta ray -->
-    <circle cx="766" cy="138" r="82" fill="url(#mantaGlow)"/>
+    <circle cx="754" cy="136" r="80" fill="url(#mantaGlow)"/>
 
     <!-- Elasmobranch manta ray gliding gracefully through the greenhouse -->
-    <g transform="translate(700, 72) scale(2.05)">
+    <g transform="translate(688, 70) scale(2.05)">
       <g transform="rotate(34 32 32)">
         <path d="M 30.6 42.5 C 30.7 49.0, 29.4 55.2, 26.8 60.4 C 26.4 61.1, 27.3 61.6, 27.9 60.9 C 31.1 55.6, 32.9 49.2, 33.4 42.5 Z" fill="#5da64e"/>
         <path d="M 27.5 40.8 C 27.2 44.2, 29.2 45.8, 32.0 45.8 C 34.8 45.8, 36.8 44.2, 36.5 40.8 Z" fill="#6ab85a"/>
@@ -138,8 +182,8 @@
       </g>
     </g>
 
-    <!-- Soft left fade so greenhouse blends seamlessly behind left typography -->
-    <rect x="440" y="0" width="165" height="296" fill="url(#fadeLeft)"/>
+    <!-- Soft left fade strictly before left plants (ends at x=545) -->
+    <rect x="440" y="0" width="105" height="296" fill="url(#fadeLeft)"/>
 
     <!-- ==================== LEFT CONTENT ==================== -->
     <!-- Top accent bar -->
