@@ -66,24 +66,28 @@
     INTERESTED IN
   </text>
 
-  <!-- Pill 1: Computer Vision -->
-  <rect x="44" y="126" width="144" height="29" rx="8" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
-  <circle cx="59" cy="140.5" r="3" fill="#38bdf8"/>
-  <text x="70" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
-    Computer Vision
+  <!-- Pill 1: Computer & Robot Vision in Agriculture -->
+  <rect x="44" y="125" width="292" height="31" rx="8" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.40" stroke-width="1"/>
+  <g transform="translate(55, 133) scale(0.62)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+    <path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+    <path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+    <path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+    <circle cx="12" cy="12" r="2.2"/>
+    <path d="M18.5 12c-1.4 2.4-3.7 3.8-6.5 3.8S6.9 14.4 5.5 12c1.4-2.4 3.7-3.8 6.5-3.8s5.1 1.4 6.5 3.8z"/>
+  </g>
+  <text x="76" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+    Computer &amp; Robot Vision in Agriculture
   </text>
 
-  <!-- Pill 2: Robot Vision in Agriculture -->
-  <rect x="198" y="126" width="212" height="29" rx="8" fill="#82cf6e" fill-opacity="0.10" stroke="#82cf6e" stroke-opacity="0.38" stroke-width="1"/>
-  <circle cx="213" cy="140.5" r="3" fill="#82cf6e"/>
-  <text x="224" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
-    Robot Vision in Agriculture
-  </text>
-
-  <!-- Pill 3: On-Device Optimization -->
-  <rect x="420" y="126" width="188" height="29" rx="8" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.38" stroke-width="1"/>
-  <circle cx="435" cy="140.5" r="3" fill="#34d399"/>
-  <text x="446" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+  <!-- Pill 2: On-Device Optimization -->
+  <rect x="348" y="125" width="192" height="31" rx="8" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.40" stroke-width="1"/>
+  <g transform="translate(359, 133) scale(0.62)" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="6" width="12" height="12" rx="2"/>
+    <rect x="10" y="10" width="4" height="4" rx="0.5" fill="#34d399"/>
+    <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+  </g>
+  <text x="380" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
     On-Device Optimization
   </text>
 
