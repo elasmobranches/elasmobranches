@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="52%" stop-color="#101b30"/>
+      <stop offset="100%" stop-color="#0b2429"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#82cf6e"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="vanishGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b2429" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mantaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#82cf6e" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#82cf6e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#82cf6e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wakeGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#82cf6e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#dcf5c9" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="wakeGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#82cf6e" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f192d" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#0f192d" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0f192d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b2429" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="900" height="296" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base background & subtle grid -->
+    <rect width="900" height="296" fill="url(#bg)"/>
+    <rect width="900" height="296" fill="url(#grid)"/>
+
+    <!-- ==================== GREENHOUSE PERSPECTIVE SCENE (RIGHT HALF) ==================== -->
+    <!-- Soft atmospheric glow at greenhouse vanishing point (730, 152) -->
+    <ellipse cx="730" cy="152" rx="190" ry="125" fill="url(#vanishGlow)"/>
+
+    <!-- Perspective longitudinal structural rails (converging to 730, 152) -->
+    <g stroke="#38bdf8" stroke-linecap="round" fill="none">
+      <!-- Top ridge rail -->
+      <line x1="730" y1="68" x2="730" y2="0" stroke-opacity="0.22" stroke-width="1.2"/>
+      <!-- Upper-left & upper-right roof purlins -->
+      <line x1="730" y1="152" x2="495" y2="-10" stroke-opacity="0.14" stroke-width="1"/>
+      <line x1="730" y1="152" x2="965" y2="-10" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="730" y1="152" x2="455" y2="76" stroke-opacity="0.12" stroke-width="1"/>
+      <line x1="730" y1="152" x2="985" y2="76" stroke-opacity="0.15" stroke-width="1"/>
+      <!-- Side eave rails -->
+      <line x1="730" y1="152" x2="460" y2="178" stroke-opacity="0.14" stroke-width="1"/>
+      <line x1="730" y1="152" x2="980" y2="178" stroke-opacity="0.18" stroke-width="1"/>
+      <!-- Aisle floor guide lines -->
+      <line x1="730" y1="168" x2="540" y2="296" stroke="#82cf6e" stroke-opacity="0.24" stroke-width="1.2"/>
+      <line x1="730" y1="168" x2="920" y2="296" stroke="#82cf6e" stroke-opacity="0.24" stroke-width="1.2"/>
+      <!-- Center aisle subtle dashed line -->
+      <line x1="730" y1="176" x2="730" y2="296" stroke="#82cf6e" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+    </g>
+
+    <!-- Greenhouse crop beds (left & right perspective trapezoids) -->
+    <polygon points="480,296 540,296 675,204 652,204" fill="url(#bedGrad)" stroke="#34d399" stroke-opacity="0.18" stroke-width="1"/>
+    <polygon points="980,296 920,296 785,204 808,204" fill="url(#bedGrad)" stroke="#34d399" stroke-opacity="0.20" stroke-width="1"/>
+
+    <!-- Minimal geometric foliage silhouettes along beds -->
+    <g fill="#82cf6e">
+      <circle cx="545" cy="274" r="14" fill-opacity="0.10"/>
+      <circle cx="572" cy="260" r="11" fill-opacity="0.12"/>
+      <circle cx="602" cy="242" r="9" fill-opacity="0.10"/>
+      <circle cx="628" cy="226" r="7" fill-opacity="0.09"/>
+
+      <circle cx="888" cy="272" r="16" fill-opacity="0.12"/>
+      <circle cx="858" cy="256" r="12" fill-opacity="0.13"/>
+      <circle cx="830" cy="239" r="9.5" fill-opacity="0.11"/>
+      <circle cx="806" cy="224" r="7.5" fill-opacity="0.10"/>
+    </g>
+
+    <!-- Receding arched greenhouse ribs (far -> near) -->
+    <!-- Arch 1 (farthest) -->
+    <path d="M 672 204 L 672 150 Q 672 104 730 100 Q 788 104 788 150 L 788 204" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Arch 2 -->
+    <path d="M 638 228 L 638 148 Q 638 82 730 76 Q 822 82 822 148 L 822 228" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+    <!-- Arch 3 -->
+    <path d="M 594 258 L 594 146 Q 594 52 730 44 Q 866 52 866 146 L 866 258" fill="none" stroke="#82cf6e" stroke-opacity="0.25" stroke-width="1.4"/>
+    <!-- Arch 4 (nearest) -->
+    <path d="M 538 296 L 538 144 Q 538 16 730 6 Q 922 16 922 144 L 922 296" fill="none" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.6"/>
+
+    <!-- Luminous swim-stream trails curving through the greenhouse aisle -->
+    <path d="M 530 228 C 595 215, 640 160, 712 156" fill="none" stroke="url(#wakeGrad1)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 552 246 C 618 232, 662 178, 730 170" fill="none" stroke="url(#wakeGrad2)" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 575 198 C 632 184, 668 140, 732 134" fill="none" stroke="url(#wakeGrad2)" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Subtle floating light motes / bubbles along swim path -->
+    <g fill="#dcf5c9">
+      <circle cx="628" cy="188" r="2.2" fill-opacity="0.55"/>
+      <circle cx="654" cy="166" r="1.5" fill-opacity="0.45"/>
+      <circle cx="678" cy="196" r="1.8" fill-opacity="0.40"/>
+      <circle cx="702" cy="126" r="1.6" fill-opacity="0.45"/>
+      <circle cx="838" cy="108" r="2.0" fill-opacity="0.35"/>
+      <circle cx="812" cy="186" r="1.5" fill-opacity="0.35"/>
+    </g>
+
+    <!-- Soft radial glow behind swimming manta ray -->
+    <circle cx="766" cy="138" r="82" fill="url(#mantaGlow)"/>
+
+    <!-- Elasmobranch manta ray gliding gracefully through the greenhouse -->
+    <g transform="translate(700, 72) scale(2.05)">
+      <g transform="rotate(34 32 32)">
+        <path d="M 30.6 42.5 C 30.7 49.0, 29.4 55.2, 26.8 60.4 C 26.4 61.1, 27.3 61.6, 27.9 60.9 C 31.1 55.6, 32.9 49.2, 33.4 42.5 Z" fill="#5da64e"/>
+        <path d="M 27.5 40.8 C 27.2 44.2, 29.2 45.8, 32.0 45.8 C 34.8 45.8, 36.8 44.2, 36.5 40.8 Z" fill="#6ab85a"/>
+        <path d="M 27.2 14.6 C 29.5 16.0, 34.5 16.0, 36.8 14.6 C 36.2 11.4, 37.2 7.6, 39.4 6.8 C 40.7 6.3, 41.8 7.4, 41.7 9.2 C 41.6 11.8, 41.2 14.2, 41.8 16.2 C 47.4 20.6, 55.4 24.4, 61.0 26.5 C 62.4 27.0, 62.5 28.5, 61.1 29.3 C 54.4 32.8, 46.2 34.4, 39.2 38.6 C 37.0 41.2, 34.8 42.8, 32.0 42.8 C 29.2 42.8, 27.0 41.2, 24.8 38.6 C 17.8 34.4, 9.6 32.8, 2.9 29.3 C 1.5 28.5, 1.6 27.0, 3.0 26.5 C 8.6 24.4, 16.6 20.6, 22.2 16.2 C 22.8 14.2, 22.4 11.8, 22.3 9.2 C 22.2 7.4, 23.3 6.3, 24.6 6.8 C 26.8 7.6, 27.8 11.4, 27.2 14.6 Z" fill="#82cf6e"/>
+        <path d="M 24.6 20.2 C 20.0 23.4, 14.6 25.8, 9.6 27.4 C 15.2 28.2, 20.8 27.2, 25.6 24.4 C 25.8 22.8, 25.4 21.3, 24.6 20.2 Z" fill="#dcf5c9"/>
+        <path d="M 39.4 20.2 C 44.0 23.4, 49.4 25.8, 54.4 27.4 C 48.8 28.2, 43.2 27.2, 38.4 24.4 C 38.2 22.8, 38.6 21.3, 39.4 20.2 Z" fill="#dcf5c9"/>
+        <path d="M 25.8 14.0 C 25.2 11.4, 24.6 9.2, 23.8 8.2 C 23.4 9.6, 23.6 12.0, 24.2 14.4 Z" fill="#dcf5c9"/>
+        <path d="M 38.2 14.0 C 38.8 11.4, 39.4 9.2, 40.2 8.2 C 40.6 9.6, 40.4 12.0, 39.8 14.4 Z" fill="#dcf5c9"/>
+        <circle cx="24.2" cy="17.8" r="2.2" fill="#18361a"/>
+        <circle cx="24.8" cy="17.1" r="0.75" fill="#ffffff"/>
+        <circle cx="39.8" cy="17.8" r="2.2" fill="#18361a"/>
+        <circle cx="40.4" cy="17.1" r="0.75" fill="#ffffff"/>
+        <path d="M 29.3 20.2 Q 32.0 22.2 34.7 20.2" fill="none" stroke="#214d24" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Soft left fade so greenhouse blends seamlessly behind left typography -->
+    <rect x="440" y="0" width="165" height="296" fill="url(#fadeLeft)"/>
+
+    <!-- ==================== LEFT CONTENT ==================== -->
+    <!-- Top accent bar -->
+    <rect x="44" y="26" width="56" height="3.5" rx="2" fill="url(#accent)"/>
+
+    <!-- Greeting eyebrow -->
+    <text x="44" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#82cf6e" letter-spacing="1.5">
+      HI, MY NAME IS
+    </text>
+
+    <!-- Name -->
+    <text x="44" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="35" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
+      DongSeok Shin
+    </text>
+
+    <!-- Small label -->
+    <text x="44" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1" letter-spacing="1.3">
+      INTERESTED IN
+    </text>
+
+    <!-- Pill 1: Computer & Robot Vision in Agriculture -->
+    <rect x="44" y="125" width="292" height="31" rx="8" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.40" stroke-width="1"/>
+    <g transform="translate(55, 133) scale(0.62)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+      <path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+      <path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+      <path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+      <circle cx="12" cy="12" r="2.2"/>
+      <path d="M18.5 12c-1.4 2.4-3.7 3.8-6.5 3.8S6.9 14.4 5.5 12c1.4-2.4 3.7-3.8 6.5-3.8s5.1 1.4 6.5 3.8z"/>
+    </g>
+    <text x="76" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+      Computer &amp; Robot Vision in Agriculture
+    </text>
+
+    <!-- Pill 2: On-Device Optimization -->
+    <rect x="348" y="125" width="192" height="31" rx="8" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.40" stroke-width="1"/>
+    <g transform="translate(359, 133) scale(0.62)" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="6" width="12" height="12" rx="2"/>
+      <rect x="10" y="10" width="4" height="4" rx="0.5" fill="#34d399"/>
+      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+    </g>
+    <text x="380" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e2e8f0">
+      On-Device Optimization
+    </text>
+
+    <!-- Concise intro inside card -->
+    <text x="44" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">
+      I'm a graduate student in South Korea exploring practical AI for agriculture.
+    </text>
+    <text x="44" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">
+      My research focuses on improving visual perception in agricultural environments.
+    </text>
+
+    <!-- Clickable Portfolio CTA bar inside card -->
+    <rect x="44" y="228" width="280" height="42" rx="11" fill="#ffffff" fill-opacity="0.05" stroke="#82cf6e" stroke-opacity="0.40" stroke-width="1"/>
+    <text x="60" y="253.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">
+      More about me
+    </text>
+    <rect x="170" y="233" width="148" height="32" rx="8" fill="#82cf6e"/>
+    <!-- Left click-pointer icon (pointing inward toward Click here) -->
+    <g transform="translate(198.3, 240.5) scale(-0.68, 0.68)" fill="none" stroke="#0b1220" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 9l5 12 1.8-5.2L21 14 9 9z" fill="#0b1220"/>
+      <path d="M7.2 2.2L8 5.1"/>
+      <path d="M5.1 8L2.2 7.2"/>
+      <path d="M14 4.1L12 6"/>
+      <path d="M6 12l-1.9 2"/>
+    </g>
+    <text x="244" y="253.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0b1220">
+      Click here
+    </text>
+    <!-- Right click-pointer icon (pointing inward toward Click here) -->
+    <g transform="translate(289.7, 240.5) scale(0.68, 0.68)" fill="none" stroke="#0b1220" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 9l5 12 1.8-5.2L21 14 9 9z" fill="#0b1220"/>
+      <path d="M7.2 2.2L8 5.1"/>
+      <path d="M5.1 8L2.2 7.2"/>
+      <path d="M14 4.1L12 6"/>
+      <path d="M6 12l-1.9 2"/>
+    </g>
+  </g>
+
+  <!-- Subtle border -->
+  <rect x="0.75" y="0.75" width="898.5" height="294.5" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+</svg>
